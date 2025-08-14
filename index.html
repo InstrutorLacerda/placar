@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Placar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>PLACAR</h1>
+    <div class="timer-container">
+      <div id="timer">00:00</div>
+      <div class="timer-buttons">
+        <button onclick="toggleTimer()">Iniciar/Pausar</button>
+        <button onclick="resetTimer()">Zerar</button>
+      </div>
+    </div>
+    <div class="teams">
+      <div class="team blue">
+		<h2>AMANÁ</h2>
+        <div class="score" id="score-blue">0</div>
+        <div class="buttons">
+          <button onclick="removePoint('blue')">-1</button>
+		  <button onclick="addPoint('blue')">+1</button>
+        </div>
+      </div>
+      <div class="team white">
+		<h3>BRAVILUZ</h3>
+        <div class="score" id="score-red">0</div>
+        <div class="buttons">
+          <button onclick="removePoint('red')">-1</button>
+		  <button onclick="addPoint('red')">+1</button>
+        </div>
+      </div>
+    </div>
+    <button class="reset-all" onclick="resetAll()">Reiniciar Jogo</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
